@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OpenPreviews Test</title>
+    <meta
+      name="description"
+      content="A minimal GitHub Pages site for testing the OpenPreviews widget."
+    >
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f4ef;
+        --fg: #172026;
+        --muted: #62727d;
+        --panel: #ffffff;
+        --accent: #1f7a6f;
+        --border: #d8d0c4;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121417;
+          --fg: #f4efe7;
+          --muted: #a9b5ba;
+          --panel: #1b2025;
+          --accent: #52c7b8;
+          --border: #343b42;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+
+      main {
+        width: min(880px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 64px 0;
+      }
+
+      header {
+        margin-bottom: 40px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(2.25rem, 5vw, 4.75rem);
+        line-height: 0.98;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.08rem;
+        max-width: 62ch;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration-thickness: 0.08em;
+        text-underline-offset: 0.18em;
+      }
+
+      section {
+        padding: 24px 0;
+        border-top: 1px solid var(--border);
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        font-size: 1rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .status {
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        margin-top: 20px;
+      }
+
+      .status div {
+        min-height: 120px;
+        padding: 18px;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+
+      .status strong {
+        display: block;
+        margin-bottom: 8px;
+      }
+
+      code {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 0.94em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>OpenPreviews Test</h1>
+        <p>
+          This minimal GitHub Pages site loads the OpenPreviews widget for
+          <a href="https://github.com/Shoot/OpenPreviewsTest">Shoot/OpenPreviewsTest</a>.
+        </p>
+      </header>
+
+      <section aria-labelledby="widget-status">
+        <h2 id="widget-status">Widget Target</h2>
+        <p>
+          The widget script is included at the end of this page with repository
+          <code>shoot/OpenPreviewsTest</code> and category
+          <code>DIC_kwDOSaduQ84C8yuz</code>.
+        </p>
+        <div class="status" aria-label="Test details">
+          <div>
+            <strong>Host</strong>
+            <span>GitHub Pages static HTML</span>
+          </div>
+          <div>
+            <strong>Purpose</strong>
+            <span>Confirm the OpenPreviews widget renders and connects to the repository.</span>
+          </div>
+          <div>
+            <strong>Expected</strong>
+            <span>An OpenPreviews interface should appear on this page after the script loads.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script
+      id="open-previews"
+      data-repository="shoot/OpenPreviewsTest"
+      data-category-id="DIC_kwDOSaduQ84C8yuz"
+      src="https://openpreviews.com/widget.js"
+    ></script>
+  </body>
+</html>
